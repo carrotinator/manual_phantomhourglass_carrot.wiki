@@ -1,6 +1,7 @@
 # Items
 
-Some items are a bit quirky, so here are the details to look up when you run into problems.
+Some items are a bit quirky, so here are the details to look up when you run into problems.  
+Sword, Shield and Regal Necklace require restarts to function properly.
 
 ## Sword and shield
 
