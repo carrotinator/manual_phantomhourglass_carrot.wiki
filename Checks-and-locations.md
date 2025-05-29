@@ -194,6 +194,7 @@ Most checks are kept as vanilla as possible, and almost always directly correlat
 ## Isle of Ruins
 
 - After setting the flag for the regal necklace the game requires a save and quit for it to let you in.
+- Wrong warping with the cyclone slate is not in logic, even in glitched logic.
 - Flags for talking to the knights have already been set, and opening the bridge and the door to the temple respectively will trigger when walking near each pyramid
 - Mutoh will send an item in the post after completing the temple
 
