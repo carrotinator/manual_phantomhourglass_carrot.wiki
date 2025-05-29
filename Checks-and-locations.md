@@ -88,6 +88,7 @@ Most checks are kept as vanilla as possible, and almost always directly correlat
 - Archery triggers off of finishing Temple of Courage. Both 1700 and 2000 points are checks, good luck!
 - The map from the girl by your ship is unobtainable
 - Getting into temple of courage requires boomerang, for hitting the west statue.
+- Beating Temple of Courage spawns Jolene outside of Molida island. Fighting her is a check, but the flag that prevents you from warping away is set so you can run if you want to, or don't have sword.
 
 ## Temple of Courage
 
@@ -142,7 +143,7 @@ Most checks are kept as vanilla as possible, and almost always directly correlat
 
 - You need the sword to hit the gossip stones.
 
-# SE Sea
+# SE Quadrant
 
 - The pirate ships can board you only after opening the ghost door on the ghost ship, they give an item.
 
