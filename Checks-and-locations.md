@@ -4,6 +4,8 @@ Most checks are kept as vanilla as possible, and almost always directly correlat
 
 # SW Quadrant
 
+- If you randomize frogs, you can enter the NE quadrant via cyclone slate as long as you have a way back.
+
 ## Mercay Island
 
 - The intro is skipped, the bridge is repaired.
