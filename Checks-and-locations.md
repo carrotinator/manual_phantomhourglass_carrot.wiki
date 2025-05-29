@@ -208,4 +208,9 @@ Most checks are kept as vanilla as possible, and almost always directly correlat
 
 ## Maze Island
 
-[Maze Easy](https://imgur.com/812rue3)![Maze Normal](https://imgur.com/AEK60JP)![Maze Expert](https://imgur.com/5bRdYUz)
+- Maze Routes:
+![Maze Easy](https://github.com/user-attachments/assets/60ac7cb3-2357-4c8a-970f-91f76a4299ef)
+gur.com/a/ntjMCFk)
+![maze normal](https://github.com/user-attachments/assets/1b67e62b-551b-4f19-84b2-215cac4cdd39)
+![maze hard](https://github.com/user-attachments/assets/59bb7930-3afc-4751-89db-8fa95728a437)
+
