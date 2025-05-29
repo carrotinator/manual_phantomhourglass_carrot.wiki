@@ -1,4 +1,4 @@
-As of v0.1.2-alpha there will be some options in the yaml!
+As of v0.2.0-alpha there are options in the yaml!
 
 ## glitched_logic
 
