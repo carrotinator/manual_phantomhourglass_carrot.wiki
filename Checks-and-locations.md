@@ -2,6 +2,8 @@
 
 Most checks are kept as vanilla as possible, and almost always directly correlate to getting something. Some checks however don’t exist due to flag shenanigans, some have unintuitive logic requirements and some hard glitch logic things are kinda obscure. Also those pesky items that don’t work immediately. So I’ll go island by island and say what to do and what to expect, and if there are silly softlocks, what to avoid.
 
+# SW Quadrant
+
 ## Mercay Island
 
 - The intro is skipped, the bridge is repaired.
@@ -60,3 +62,146 @@ Most checks are kept as vanilla as possible, and almost always directly correlat
   - See Metals, Phantom Door and Goal under items for more.
 - Bellum
   - See Metals, Phantom Door and Goal under items for more.
+
+## Cannon Island
+
+- Most Checks don't require any items
+- Salvage arm requires Courage Crest
+- Since the cannon on the boat is tied to the flag of buying the cannon, getting the cannon before visiting Cannon Island will prevent Eddo from selling you another. Ether pretend he did anyway, or unset the cannon bit for the realism. This also means that you want to unset the cannon bit after buying the check if you haven't got the cannon yet.
+- Getting the courage crest and setting Eddo in the selling salvage arm state also takes precedent over selling the cannon.
+
+## Isle of Ember
+
+- All of the Astrid Quest is skipped, and the door to the mountain is unlocked by default
+- Astrid reads all sorts of game progression flags, so won't give you the Power Gem for completing Temple of Fire
+- Astrid will give you a check for finishing wind temple
+- If you have trouble finding a microphone sample that will blow out the candles to the temple, the [file in the description here](https://www.youtube.com/watch?v=Eo6o0KUhZ04) worked for me.
+
+## Temple of Fire
+
+- The spin attack switches on 1F can also be triggerd by bombs or boomerang
+- Several of the switches over lava can be hit with a bomb throw
+- Beating Blaaz opens the shipyard on Mercay that houses a check
+
+## Molida Island
+- The sea monster of the island spawns after salvaging the Courage Crest, and won't show up at all unless you're playing with salvaging on.
+- Archery triggers off of finishing Temple of Courage. Both 1700 and 2000 points are checks, good luck!
+- The map from the girl by your ship is unobtainable
+- Getting into temple of courage requires boomerang, for hitting the west statue.
+
+## Temple of Courage
+
+- This is the most complicated dungeon logic wise. Hammer and grappling hook blow it wide open.
+- There is a case where you can, if you have throwable keys randomized, get the chest before the boss without bow. It requires hammer clipping to open the shortcut to the torch puzzle, and all small keys to progress normally and hit the colored block switch.
+
+## Spirit Island
+
+- You need to beat temple of courage before it will let you upgrade the Spirit of Courage
+- The spirits won't upgrade your spirits if they've already been upgraded. They give an upgrade for each spirit at 10 and 20 spirit gems.
+
+## Nyave
+
+- Nyave will probably give you lots of treasures, but it only counts for 1 check.
+
+# NW Quadrant
+
+## NW Quadrant fog
+
+- When entering the fog, you will enter spirit guidance mode, independent of how many spirits you've obtained. You can enter the ghost ship immediately
+- To safely pass through the fog from south to north you still need to travel the twisty path, it will still work in spirit mode.
+- This is kinda annoying for multiple trips, so I recommend either not randomizing frogs or starting with frogs and cyclone slate.
+- I haven't figured out yet what flag removes the cyclone preventing regular travel from the SW to the NW quadrant.
+
+## Ghost ship
+
+- When entering the ghost ship, 3 out of 4 sisters have already been 'rescued'.
+- To hit the first spike, you can use a well timed bomb if you have nothing else
+- Rescuing the 4th sister will trigger the Cubus Sister Fight, and it can give a Pure Metal
+- Entering the ghost door will despawn the ghost ship and remove the fog. This will prevent you from getting the rest of the ghost ship checks. You might get the heart container via post, but that hasn't been tested yet, so i recommend full clearing first (logic expects the same items for full clearing for opening the ghost door). Or just give yourself the checks you forgot.
+
+## Isle of gusts
+
+- There are a bunch of cryptic dig spot checks on Isle of Gusts.
+
+## Temple of Wind
+
+- To activate the gusts to the boss door you need to defeat the snakes in the combat room to the east of 1F.
+
+## Bannan Island
+
+- Joanne is already in the wayfarers pool, and you can enter straight away.
+- You won't get Jolene's letter in the post, but you can give it to Joanne for a check.
+- You can't beat the cannon game without the cannon, but playing it will trigger Salvator's letter arriving by post.
+- To get the swordsmans scroll chest, you give the wood heart to the wayfarer, who's ship appears in the SE quadrant after having the heart in your inventory and having gotten the fishing rod check from the wayfarer.
+
+## Zauz's Island
+
+- Zauz will give a check, but it won't trigger if you've set the bit to spawn phantoms in TotOK B13
+
+## Uncharted Island
+
+- You need the sword to hit the gossip stones.
+
+# SE Sea
+
+- The pirate ships can board you only after opening the ghost door on the ghost ship, they give an item.
+
+## Goron Island
+
+- All the gorons have been spoken too except the one that gives you an item for killing the yellow chus, and the one that opens the bridge when you shout
+- You can kill the chus with just shovel and hammer if the chus are standing right on the edge.
+- Using bombchu camera displacement to get a better view will softlock after killing the final one.
+- The goron quiz is a check
+- You can leave at any time
+
+## Goron Temple
+
+- Gongoron is waiting on B1!
+
+## Harrow Island
+
+- There is now an option to disable Harrow Hsland checks cause it's stupid rng.
+- Getting check 3 and 4 in vanilla require opening the NE sea chart chest in TotOK. That is set at the start so you can get them as soon as you can reach Harrow.
+
+## Dee Ess Island
+
+- There are a bunch of dig spots that give checks if you have digsanity on.
+- I haven't figured out how to spawn Gongoron's letter yet, and activate the minigame.
+
+## Isle of Frost
+
+- The imposter has already been discovered, and you can go straight the great ice plains.
+- A lot of signs have a check you get for digging in front of them, if you have digsanity on.
+- Yooks don't take damage from bombs if thrown at them, but do if a bomb or chu explodes next to them while they are stunned.
+- It is not in logic to use the respawning bomb flower to kill the dark ook with nothing else, it expects you to have another source of damage. That could be regular bombs though.
+- I haven't figured out how to trigger Aroo's letter
+
+## Temple of Ice
+
+- Key logic with glitch logic is weird cause you can enter all key doors independent of one another if you hammer clip past the shortcut door
+- You can hit the switch to melt the ice to enter 3F by holding an exploding bomb next to it, or with bombchu camera displacement and hammer from the peg.
+- Double hitting the colored block switch on 1F is in logic, and lets you get the 3F checks without bombs
+- You can hit the switch state switch on B1 with a hammer clip to skip a key (the check in the chest requires it though)
+- The spin attack switch can be hit with just bombs or boomerang
+
+# NE Quadrant
+
+## Isle of the dead
+
+- Rupore cave!
+- Getting the Regal Necklace chest sets the state for it working in the overworld.
+
+## Isle of Ruins
+
+- After setting the flag for the regal necklace the game requires a save and quit for it to let you in.
+- Flags for talking to the knights have already been set, and opening the bridge and the door to the temple respectively will trigger when walking near each pyramid
+- Mutoh will send an item in the post after completing the temple
+
+## Mutoh's Temple
+
+- You can beat the first floor with nothing by throwing pots at the switches (you still need a damage source to kill the stalfos).
+- Speedrunning tricks like hammer clip and arrow despawn are in glitched logic!
+
+## Maze Island
+
+- I have some handy route notes that I'll add here
