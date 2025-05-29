@@ -2,7 +2,7 @@ As of v0.2.0-alpha there are options in the yaml!
 
 ## glitched_logic
 
-- Hammer clips, arrow despawns, bombchu camera displacement and hitting hammer switches from afar with rolling are in logic. Cyclone Slate Wrong Warping is not.
+- Hammer clips, arrow despawns, bombchu camera displacement and hitting hammer switches from afar with rolling are in logic. Regal Necklace Skip is not.
 
 ## kill_phantoms_without_phantom_sword
 
