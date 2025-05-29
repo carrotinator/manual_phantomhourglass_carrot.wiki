@@ -6,7 +6,7 @@ As of v0.2.0-alpha there are options in the yaml!
 
 ## kill_phantoms_without_phantom_sword
 
-- It is in logic to kill phantoms as long as there is a pit to push them into and you have either grappling hook or a way to stun them, that is arrows, hammer or sword and spirit of power level 1.
+- It is in logic to kill phantoms as long as there is a pit to push them into and you have either grappling hook or a way to stun them, that is arrows, hammer or (sword and Spirit of Power level 1).
 
 ## randomize_frogs
 
