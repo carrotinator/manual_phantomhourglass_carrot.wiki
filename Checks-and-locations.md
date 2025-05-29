@@ -208,4 +208,4 @@ Most checks are kept as vanilla as possible, and almost always directly correlat
 
 ## Maze Island
 
-- I have some handy route notes that I'll add here
+[Maze Easy](https://imgur.com/812rue3)![Maze Normal](https://imgur.com/AEK60JP)![Maze Expert](https://imgur.com/5bRdYUz)
