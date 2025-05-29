@@ -16,7 +16,7 @@ Most checks are kept as vanilla as possible, and almost always directly correlat
 - Opening the treasure teller requires getting the Courage Crest from TotOK B6
 - Freedle gives an item. In vanilla it’s after getting the SE sea chart, but it’s actually tied to opening it’s chest in TotOK, and it felt better to have freedle open from the start.
 
-## TotOK
+## Temple of the Ocean King (TotOK)
 
 - **There are softlocks in TotOK, save before entering**
 - Phantom Hourglass is a check. If you don’t get it and use the warp from bellum, **it softlocks**.
