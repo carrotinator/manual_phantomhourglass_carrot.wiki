@@ -13,14 +13,13 @@ Sword, Shield and Regal Necklace require restarts to function properly.
 
 - The items menu won’t show up until you’ve saved and quit with boomerang in your inventory. After that you can remove the boomerang and everything will work.
 - When picking up capacity upgrades, they won’t auto refill. If you want to go the distance, bomb count is 0x021BA680, arrow count 0x021BA682 and bombchu count 0x021BA686, all 2 bytes. The flag setting action replay code sets your ammo count to their default.
-- The capacity upgrade memory values are just the number of upgrades, starting at 0.
 - I have a graphical issue with digging, it’s not updating the tiles. Not related to the manual.
-- This manual is glitched logic, and a lot of that is hammer clips. If you see a switch on the other side of a wall, your hammer can hit it.
+- If running glitched logic, there are a lot of hammer clips. If you see a switch on the other side of a wall, your hammer can hit it.
 
 ## Sea Charts
 
-- The SW sea chart is bugged and can’t be opened from the inventory for getting the courage crest on TotOK B6 there is a fix thingy
-- The game crashes or softlocks if you click on an island map in the SW quadrant, and then click back.
+- The SW sea chart is bugged and can’t be opened from the inventory. For getting the courage crest on TotOK B6 there is a memory address to enter that gives it directly.
+- There is a way to softlock with islands and SW quadrant, but i can't remember how to reproduce it.
 - You can leave Mercay without the SW sea chart, but logic expects you to find it first
 - A bunch of checks that in the vanilla game are tied to getting sea charts are actually tied to opening their chests in TotOK. Most of these flags are set at the beginning.
   - The item from Freedle and the 3rd and 4th map on Harrow island are examples.
@@ -64,9 +63,10 @@ Sword, Shield and Regal Necklace require restarts to function properly.
 
 ## Courage Crest and Salvage
 
-- Salvaging is not implemented nor are treasure maps
-- Getting the crest of courage on your map in TotOK B6 is, and it unlocks a bunch of checks in other ways
-  - Buying Salvage arm from Eddo and buying map from yellow guy on Mercay are examples.
+- Salvaging and treasure maps are implemented from v0.2.0-alpha!
+- It is an option you can enable if you want to have a bad time.
+- Getting the crest of courage on your map in TotOK B6 is an item independant of the salvage option, and it unlocks a bunch of checks in other ways. Salvaging it however is only a check if salvaging is on.
+  - Buying Salvage arm from Eddo and buying map from yellow guy on Mercay are examples of checks related to having the crest on the map.
 
 ## Trade Quest Items
 
@@ -74,11 +74,17 @@ Sword, Shield and Regal Necklace require restarts to function properly.
 
 ## Frogs and Glyphs
 
-- Glyphs are items and are logically accounted for.
-- However, during testing it is real nice QoL to use them from the start, and as of version alpha 0.1.2, Cyclone Slate is a default starting item.
-- Glyphs are therefore included in the flag-setting action replay code. It is up to you whether you use them before you unlock their items or not.
-  - You can also manually disable them, see the spreadsheet for their memory locations.
-- Frogs are also checks, they only require cannon.
+- Glyphs are items and are logically accounted for if you enable the option! It makes frogs checks, they only require hitting with a cannon logically.
+- However, during testing it is real nice QoL to use them from the start, I like to add Cyclone Slate as a starting item in my yaml.
+- Disabling frog randomizer makes logic assume you get your glyphs from their vanilla frogs.
+- If you want to start with glyphs and have it logically be required to say warp to NE without getting the SE chart, you need frogs enabled.
+  - That warp in particular will only be in logic if you have a way back.
+
+## Post
+
+- There is an option to enable receiving checks in the post.
+- It can take a day of irl time to receive a letter, so only enable if you know you're going to be playing over several days.
+- Some post is still not accounted for, like Gongorons letter that enables the rolling minigame on Dee Ess Island.
 
 ## Pure Metals, Phantom Door and Goal
 
@@ -116,10 +122,12 @@ D2000000 00000000
 
 ## Keys and key logic
 
-- Currently keysanity is the only option. This includes small keys, boss keys, force gems and shaped crystals.
-- I play as if I can’t use them unless I have their item in archipelago.
+- Currently keysanity is the only option for keys, but there is a toggle for whether the keys in object form (boss keys, force gems and shape crystals) are randomized or not.
+  - If not randomized, you get them from their vanilla locations and they are not visible in archipelago.
+- I play as if I can’t use keys unless I have their item in archipelago.
 - As with most key logic, you need as many small keys as doors you can reach before any of them are in logic.
 - You can save scum keys i guess, still not in logic.
+- Key requirements are different depending on the logic settings. Glitch logic often requires more keys cause you can reach more doors out of order.
 - If you need to get a key you can’t get the vanilla way, there are action replay codes for the various dungeons [here](https://web.archive.org/web/20071019214730/http://kodewerx.net/forum/viewtopic.php?f=19&t=4440).
 - If you need to enter a room requiring a throwable key, I usually edit my floor and room id to put me through the appropriate entrance. In TotOK every room down adds 1 to the floor value
   - Stage: 0x021B2E54 (4 bytes)
