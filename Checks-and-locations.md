@@ -11,7 +11,7 @@ Most checks are kept as vanilla as possible, and almost always directly correlat
 - Clearing the rocks from the cuckoo guy is a check
 - Bonking trees with guaranteed rupees are checks if you enable the option
 - Oshus is kinda buggy at the moment. Certain events can put him in a state where he will give a force gem. The only one i confirmed so far is getting the phantom blade from Zauz. So for now that is Oshus’ logic.
-- Setting out to sea logically requires the SW sea chart, but you can just go if you want to. You might not be able to return though.
+- Setting out to sea logically requires the SW sea chart, but you can just go if you want to. If you leave the quadrant you will be not be able to return, unless you cheat it in.
 - Opening the shipyard requires beating Temple of Flames.
 - Opening the treasure teller requires getting the Courage Crest from TotOK B6
 - Freedle gives an item. In vanilla it’s after getting the SE sea chart, but it’s actually tied to opening it’s chest in TotOK, and it felt better to have freedle open from the start.
@@ -24,7 +24,7 @@ Most checks are kept as vanilla as possible, and almost always directly correlat
 - Sand and hearts are not considered in logic, and can create interesting challenges.
 - Heart pots respawn infinitely on changing floor. Abuse it.
 - Swift phantoms spawn immediately.
-- Killing phantoms is in logic if you can stun them and there is a hole to push them into. Grappling hook is also enough.
+- Killing phantoms without phantom sword is an option you can enable. They are logically killable if you can stun them and there is a hole to push them into. Grappling hook is also enough.
 - Key logic for the temple assumes you start with however many keys you’ve gotten
   - The midway does not reset keys, like time, you lose as many as it took to get there.
   - The door on 1F permanently uses a key
