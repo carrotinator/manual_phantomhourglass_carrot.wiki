@@ -9,9 +9,9 @@ Most checks are kept as vanilla as possible, and almost always directly correlat
 - The intro is skipped, the bridge is repaired.
 - The sword chest will put a fully functional sword on link when you open it, but it will disappear with a save and quit. If starting from a fresh save file you might as well check the sword chest before save and quitting for file stability
 - Clearing the rocks from the cuckoo guy is a check
-- Bonking trees with guaranteed rupees are checks
+- Bonking trees with guaranteed rupees are checks if you enable the option
 - Oshus is kinda buggy at the moment. Certain events can put him in a state where he will give a force gem. The only one i confirmed so far is getting the phantom blade from Zauz. So for now that is Oshus’ logic.
-- Setting out to sea logically requires the SW sea chart, but you can just go if you want to. Those water are untested.
+- Setting out to sea logically requires the SW sea chart, but you can just go if you want to. You might not be able to return though.
 - Opening the shipyard requires beating Temple of Flames.
 - Opening the treasure teller requires getting the Courage Crest from TotOK B6
 - Freedle gives an item. In vanilla it’s after getting the SE sea chart, but it’s actually tied to opening it’s chest in TotOK, and it felt better to have freedle open from the start.
