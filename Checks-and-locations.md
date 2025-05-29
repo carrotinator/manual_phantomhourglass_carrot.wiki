@@ -161,7 +161,7 @@ Most checks are kept as vanilla as possible, and almost always directly correlat
 
 ## Harrow Island
 
-- There is now an option to disable Harrow Hsland checks cause it's stupid rng.
+- There is now an option to disable Harrow Island checks cause it's stupid rng.
 - Getting check 3 and 4 in vanilla require opening the NE sea chart chest in TotOK. That is set at the start so you can get them as soon as you can reach Harrow.
 
 ## Dee Ess Island
